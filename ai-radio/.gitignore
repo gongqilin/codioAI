@@ -1,0 +1,10 @@
+.env
+server/.env
+web/.env
+web/.env.local
+*.pyc
+__pycache__/
+node_modules/
+.next/
+data/tts/
+data/cache/

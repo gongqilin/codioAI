@@ -1,0 +1,317 @@
+0 verbose cli E:\node.js_20.11.0\node.exe E:\node.js_20.11.0\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.2.4
+2 info using node@v20.11.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:E:\node.js_20.11.0\node_modules\npm\npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 3ms
+7 timing config:load:cli Completed in 1ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:D:\code\codioAI电台\ai-radio\web\.npmrc Completed in 0ms
+10 timing config:load:project Completed in 3ms
+11 timing config:load:file:C:\Users\gongq\.npmrc Completed in 1ms
+12 timing config:load:user Completed in 1ms
+13 timing config:load:file:E:\node.js_20.11.0\node_global\etc\npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 12ms
+17 timing npm:load:configload Completed in 13ms
+18 timing config:load:flatten Completed in 1ms
+19 timing npm:load:mkdirpcache Completed in 0ms
+20 timing npm:load:mkdirplogs Completed in 0ms
+21 verbose title npm install
+22 verbose argv "install"
+23 timing npm:load:setTitle Completed in 0ms
+24 timing npm:load:display Completed in 1ms
+25 verbose logfile logs-max:10 dir:D:\code\codioAI电台\ai-radio\web\.npm-cache\_logs\2026-04-24T08_08_58_127Z-
+26 verbose logfile D:\code\codioAI电台\ai-radio\web\.npm-cache\_logs\2026-04-24T08_08_58_127Z-debug-0.log
+27 timing npm:load:logFile Completed in 6ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 64ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 timing arborist:ctor Completed in 0ms
+34 timing idealTree:init Completed in 37ms
+35 timing idealTree:userRequests Completed in 0ms
+36 silly idealTree buildDeps
+37 silly fetch manifest next@14.2.28
+38 http fetch GET 200 https://registry.npmmirror.com/next 42ms (cache hit)
+39 silly fetch manifest @opentelemetry/api@^1.1.0
+40 http fetch GET 200 https://registry.npmmirror.com/@opentelemetry%2fapi 7ms (cache hit)
+41 silly fetch manifest @playwright/test@^1.41.2
+42 http fetch GET 200 https://registry.npmmirror.com/@playwright%2ftest 10ms (cache hit)
+43 silly fetch manifest react@18.3.1
+44 http fetch GET 200 https://registry.npmmirror.com/react 6ms (cache hit)
+45 silly fetch manifest react-dom@18.3.1
+46 http fetch GET 200 https://registry.npmmirror.com/react-dom 11ms (cache hit)
+47 silly fetch manifest sass@^1.3.0
+48 http fetch GET 200 https://registry.npmmirror.com/sass 3ms (cache hit)
+49 silly placeDep ROOT next@14.2.28 REPLACE for: ai-radio-web@0.1.0 want: 14.2.28
+50 silly fetch manifest @next/swc-darwin-arm64@14.2.28
+51 silly fetch manifest @next/swc-darwin-x64@14.2.28
+52 silly fetch manifest @next/swc-linux-arm64-gnu@14.2.28
+53 silly fetch manifest @next/swc-linux-arm64-musl@14.2.28
+54 silly fetch manifest @next/swc-linux-x64-gnu@14.2.28
+55 silly fetch manifest @next/swc-linux-x64-musl@14.2.28
+56 silly fetch manifest @next/swc-win32-arm64-msvc@14.2.28
+57 silly fetch manifest @next/swc-win32-ia32-msvc@14.2.28
+58 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-x64 17ms (cache hit)
+59 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-gnu 28ms (cache hit)
+60 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-darwin-arm64 40ms (cache hit)
+61 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-arm64-musl 58ms (cache hit)
+62 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-musl 73ms (cache hit)
+63 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-win32-ia32-msvc 84ms (cache hit)
+64 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-linux-x64-gnu 94ms (cache hit)
+65 http fetch GET 200 https://registry.npmmirror.com/@next%2fswc-win32-arm64-msvc 108ms (cache hit)
+66 timing idealTree:#root Completed in 419ms
+67 silly placeDep ROOT @next/swc-darwin-arm64@14.2.28 OK for: next@14.2.28 want: 14.2.28
+68 silly placeDep ROOT @next/swc-darwin-x64@14.2.28 OK for: next@14.2.28 want: 14.2.28
+69 silly placeDep ROOT @next/swc-linux-arm64-gnu@14.2.28 OK for: next@14.2.28 want: 14.2.28
+70 silly placeDep ROOT @next/swc-linux-arm64-musl@14.2.28 OK for: next@14.2.28 want: 14.2.28
+71 silly placeDep ROOT @next/swc-linux-x64-gnu@14.2.28 OK for: next@14.2.28 want: 14.2.28
+72 silly placeDep ROOT @next/swc-linux-x64-musl@14.2.28 OK for: next@14.2.28 want: 14.2.28
+73 silly placeDep ROOT @next/swc-win32-arm64-msvc@14.2.28 OK for: next@14.2.28 want: 14.2.28
+74 silly placeDep ROOT @next/swc-win32-ia32-msvc@14.2.28 OK for: next@14.2.28 want: 14.2.28
+75 timing idealTree:node_modules/next Completed in 12ms
+76 timing idealTree:node_modules/@next/swc-darwin-arm64 Completed in 0ms
+77 timing idealTree:node_modules/@next/swc-darwin-x64 Completed in 0ms
+78 timing idealTree:node_modules/@next/swc-linux-arm64-gnu Completed in 0ms
+79 timing idealTree:node_modules/@next/swc-linux-arm64-musl Completed in 0ms
+80 timing idealTree:node_modules/@next/swc-linux-x64-gnu Completed in 0ms
+81 timing idealTree:node_modules/@next/swc-linux-x64-musl Completed in 0ms
+82 timing idealTree:node_modules/@next/swc-win32-arm64-msvc Completed in 0ms
+83 timing idealTree:node_modules/@next/swc-win32-ia32-msvc Completed in 0ms
+84 timing idealTree:buildDeps Completed in 431ms
+85 timing idealTree:fixDepFlags Completed in 0ms
+86 timing idealTree Completed in 469ms
+87 timing reify:loadTrees Completed in 470ms
+88 timing reify:diffTrees Completed in 2ms
+89 silly reify mark retired [ 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\next' ]
+90 silly reify mark retired [
+90 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-darwin-arm64'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-darwin-x64'
+91 silly reify ]
+92 silly reify mark retired [
+92 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-arm64-gnu'
+92 silly reify ]
+93 silly reify mark retired [
+93 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-x64-gnu'
+93 silly reify ]
+94 silly reify mark retired [
+94 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-arm64-musl'
+94 silly reify ]
+95 silly reify mark retired [
+95 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-x64-musl'
+95 silly reify ]
+96 silly reify mark retired [
+96 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-win32-ia32-msvc'
+96 silly reify ]
+97 silly reify mark retired [
+97 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-win32-arm64-msvc'
+97 silly reify ]
+98 silly reify mark retired [
+98 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\loose-envify',
+98 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\loose-envify',
+98 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\loose-envify.cmd',
+98 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\loose-envify.ps1'
+98 silly reify ]
+99 silly reify mark retired [
+99 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\nanoid',
+99 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\nanoid',
+99 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\nanoid.cmd',
+99 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\nanoid.ps1'
+99 silly reify ]
+100 silly reify mark retired [
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\typescript',
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsc',
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsc.cmd',
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsc.ps1',
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsserver',
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsserver.cmd',
+100 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsserver.ps1'
+100 silly reify ]
+101 silly reify moves {
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\next': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.next-AOMu6OXH',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-darwin-arm64': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-darwin-arm64-7P1bKGVw',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-darwin-x64': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-darwin-x64-lGA0m3Ja',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-arm64-gnu': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-linux-arm64-gnu-hDGtOoTW',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-x64-gnu': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-linux-x64-gnu-Kg7mc18F',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-arm64-musl': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-linux-arm64-musl-5gRHbMaW',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-x64-musl': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-linux-x64-musl-90QUqXvu',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-win32-ia32-msvc': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-win32-ia32-msvc-awGXM0Dh',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-win32-arm64-msvc': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\.swc-win32-arm64-msvc-kEhA22hK',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\loose-envify': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.loose-envify-y6k6JmB3',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\loose-envify': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.loose-envify-TRhrhHsk',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\loose-envify.cmd': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.loose-envify.cmd-fuFpPf4q',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\loose-envify.ps1': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.loose-envify.ps1-4iiaKbzU',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\nanoid': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.nanoid-984EQnUG',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\nanoid': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.nanoid-iXx3dPcB',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\nanoid.cmd': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.nanoid.cmd-DNJs4WOX',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\nanoid.ps1': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.nanoid.ps1-3ft10iVK',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\typescript': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.typescript-1KHNlJVx',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsc': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.tsc-ertsmSJT',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsc.cmd': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.tsc.cmd-W7UAUfRV',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsc.ps1': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.tsc.ps1-KzwdYLUz',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsserver': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.tsserver-Agx9K2q8',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsserver.cmd': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.tsserver.cmd-THI9RgiS',
+101 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\tsserver.ps1': 'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\.bin\\.tsserver.ps1-43n9UmqA'
+101 silly reify }
+102 timing reify:retireShallow Completed in 668ms
+103 timing reify:createSparse Completed in 1ms
+104 timing reify:loadBundles Completed in 0ms
+105 silly audit bulk request {
+105 silly audit   busboy: [ '1.6.0' ],
+105 silly audit   'caniuse-lite': [ '1.0.30001790' ],
+105 silly audit   'client-only': [ '0.0.1' ],
+105 silly audit   'graceful-fs': [ '4.2.11' ],
+105 silly audit   'js-tokens': [ '4.0.0' ],
+105 silly audit   csstype: [ '3.2.3' ],
+105 silly audit   'loose-envify': [ '1.4.0' ],
+105 silly audit   picocolors: [ '1.1.1' ],
+105 silly audit   nanoid: [ '3.3.11' ],
+105 silly audit   postcss: [ '8.4.31' ],
+105 silly audit   react: [ '18.3.1' ],
+105 silly audit   scheduler: [ '0.23.2' ],
+105 silly audit   'react-dom': [ '18.3.1' ],
+105 silly audit   'source-map-js': [ '1.2.1' ],
+105 silly audit   streamsearch: [ '1.1.0' ],
+105 silly audit   'styled-jsx': [ '5.1.1' ],
+105 silly audit   tslib: [ '2.8.1' ],
+105 silly audit   'undici-types': [ '6.21.0' ],
+105 silly audit   typescript: [ '5.8.3' ],
+105 silly audit   '@next/swc-win32-x64-msvc': [ '14.2.28' ],
+105 silly audit   '@next/env': [ '14.2.28' ],
+105 silly audit   '@swc/counter': [ '0.1.3' ],
+105 silly audit   '@swc/helpers': [ '0.5.5' ],
+105 silly audit   '@types/prop-types': [ '15.7.15' ],
+105 silly audit   '@types/node': [ '22.15.3' ],
+105 silly audit   '@types/react': [ '18.3.22' ],
+105 silly audit   '@types/react-dom': [ '18.3.7' ],
+105 silly audit   next: [ '14.2.28' ],
+105 silly audit   '@next/swc-darwin-arm64': [ '14.2.28' ],
+105 silly audit   '@next/swc-darwin-x64': [ '14.2.28' ],
+105 silly audit   '@next/swc-linux-arm64-gnu': [ '14.2.28' ],
+105 silly audit   '@next/swc-linux-arm64-musl': [ '14.2.28' ],
+105 silly audit   '@next/swc-linux-x64-gnu': [ '14.2.28' ],
+105 silly audit   '@next/swc-linux-x64-musl': [ '14.2.28' ],
+105 silly audit   '@next/swc-win32-arm64-msvc': [ '14.2.28' ],
+105 silly audit   '@next/swc-win32-ia32-msvc': [ '14.2.28' ]
+105 silly audit }
+106 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-win32-arm64-msvc
+107 silly reify mark deleted [
+107 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-win32-arm64-msvc'
+107 silly reify ]
+108 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-win32-ia32-msvc
+109 silly reify mark deleted [
+109 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-win32-ia32-msvc'
+109 silly reify ]
+110 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-linux-x64-musl
+111 silly reify mark deleted [
+111 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-x64-musl'
+111 silly reify ]
+112 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-linux-arm64-musl
+113 silly reify mark deleted [
+113 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-arm64-musl'
+113 silly reify ]
+114 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-linux-x64-gnu
+115 silly reify mark deleted [
+115 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-x64-gnu'
+115 silly reify ]
+116 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-linux-arm64-gnu
+117 silly reify mark deleted [
+117 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-linux-arm64-gnu'
+117 silly reify ]
+118 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-darwin-x64
+119 silly reify mark deleted [
+119 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-darwin-x64'
+119 silly reify ]
+120 verbose reify failed optional dependency D:\code\codioAI电台\ai-radio\web\node_modules\@next\swc-darwin-arm64
+121 silly reify mark deleted [
+121 silly reify   'D:\\code\\codioAI电台\\ai-radio\\web\\node_modules\\@next\\swc-darwin-arm64'
+121 silly reify ]
+122 timing reifyNode:node_modules/@next/swc-win32-arm64-msvc Completed in 28ms
+123 timing reifyNode:node_modules/@next/swc-win32-ia32-msvc Completed in 29ms
+124 timing reifyNode:node_modules/@next/swc-linux-x64-musl Completed in 29ms
+125 timing reifyNode:node_modules/@next/swc-linux-arm64-musl Completed in 29ms
+126 timing reifyNode:node_modules/@next/swc-linux-x64-gnu Completed in 29ms
+127 timing reifyNode:node_modules/@next/swc-linux-arm64-gnu Completed in 29ms
+128 timing reifyNode:node_modules/@next/swc-darwin-x64 Completed in 28ms
+129 timing reifyNode:node_modules/@next/swc-darwin-arm64 Completed in 28ms
+130 silly tarball no local data for next@https://registry.npmmirror.com/next/-/next-14.2.28.tgz. Extracting by manifest.
+131 http fetch GET 200 https://registry.npmmirror.com/nanoid 8ms (cache hit)
+132 http fetch GET 200 https://registry.npmmirror.com/loose-envify 11ms (cache hit)
+133 http fetch GET 200 https://registry.npmmirror.com/typescript 20ms (cache hit)
+134 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 427ms
+135 silly audit bulk request failed [object Object]
+136 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/audits/quick 156ms
+137 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/audits/quick - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+137 verbose audit error     at E:\node.js_20.11.0\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+137 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+137 verbose audit error     at async [getReport] (E:\node.js_20.11.0\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:335:21)
+137 verbose audit error     at async AuditReport.run (E:\node.js_20.11.0\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+137 verbose audit error   headers: [Object: null prototype] {
+137 verbose audit error     server: [ 'Tengine' ],
+137 verbose audit error     date: [ 'Fri, 24 Apr 2026 08:08:58 GMT' ],
+137 verbose audit error     'content-type': [ 'application/json' ],
+137 verbose audit error     'transfer-encoding': [ 'chunked' ],
+137 verbose audit error     connection: [ 'keep-alive' ],
+137 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+137 verbose audit error     via: [ 'ens-cache12.hk47[,404666]' ],
+137 verbose audit error     'timing-allow-origin': [ '*' ],
+137 verbose audit error     eagleid: [ '9b66b4a017770181381105737e' ],
+137 verbose audit error     'x-fetch-attempts': [ '1' ]
+137 verbose audit error   },
+137 verbose audit error   statusCode: 404,
+137 verbose audit error   code: 'E404',
+137 verbose audit error   method: 'POST',
+137 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/audits/quick',
+137 verbose audit error   body: {
+137 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+137 verbose audit error   },
+137 verbose audit error   pkgid: undefined
+137 verbose audit error }
+138 silly audit error [object Object]
+139 timing auditReport:getReport Completed in 593ms
+140 silly audit report null
+141 timing reify:audit Completed in 593ms
+142 http fetch GET 200 https://cdn.npmmirror.com/packages/loose-envify/1.4.0/loose-envify-1.4.0.tgz 842ms (cache hit)
+143 timing reifyNode:node_modules/loose-envify Completed in 893ms
+144 http fetch GET 200 https://cdn.npmmirror.com/packages/nanoid/3.3.11/nanoid-3.3.11.tgz 2260ms (cache hit)
+145 timing reifyNode:node_modules/nanoid Completed in 2315ms
+146 http fetch GET 200 https://cdn.npmmirror.com/packages/typescript/5.8.3/typescript-5.8.3.tgz 7573ms (cache hit)
+147 timing reifyNode:node_modules/typescript Completed in 7883ms
+148 http fetch GET 200 https://cdn.npmmirror.com/packages/next/14.2.28/next-14.2.28.tgz 13296ms (cache miss)
+149 timing reifyNode:node_modules/next Completed in 13328ms
+150 timing reify:unpack Completed in 13329ms
+151 timing reify:unretire Completed in 0ms
+152 timing build:queue Completed in 1ms
+153 timing build:link:node_modules/loose-envify Completed in 6ms
+154 timing build:link:node_modules/nanoid Completed in 6ms
+155 timing build:link:node_modules/next Completed in 6ms
+156 timing build:link:node_modules/typescript Completed in 6ms
+157 timing build:link Completed in 6ms
+158 timing build:deps Completed in 7ms
+159 timing build Completed in 7ms
+160 timing reify:build Completed in 7ms
+161 timing reify:trash Completed in 65ms
+162 timing reify:save Completed in 9ms
+163 timing reify Completed in 14562ms
+164 silly CHANGE node_modules/typescript
+165 silly CHANGE node_modules/nanoid
+166 silly CHANGE node_modules/loose-envify
+167 silly CHANGE node_modules/@next/swc-win32-arm64-msvc
+168 silly CHANGE node_modules/@next/swc-win32-ia32-msvc
+169 silly CHANGE node_modules/@next/swc-linux-x64-musl
+170 silly CHANGE node_modules/@next/swc-linux-arm64-musl
+171 silly CHANGE node_modules/@next/swc-linux-x64-gnu
+172 silly CHANGE node_modules/@next/swc-linux-arm64-gnu
+173 silly CHANGE node_modules/@next/swc-darwin-x64
+174 silly CHANGE node_modules/@next/swc-darwin-arm64
+175 silly CHANGE node_modules/next
+176 timing command:install Completed in 14567ms
+177 verbose exit 0
+178 timing npm Completed in 14841ms
+179 info ok

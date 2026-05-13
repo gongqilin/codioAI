@@ -1,0 +1,165 @@
+{
+  "version": "2026-05-04",
+  "policy": {
+    "mode": "strict_small_tags",
+    "min_normalized_tag_weight": 0.28,
+    "max_genres_per_track": 2,
+    "max_subgenres_per_track": 4,
+    "max_facets_per_track": 6
+  },
+  "ignore": {
+    "seen live": "user_action",
+    "favorite": "user_preference",
+    "favorites": "user_preference",
+    "favourite": "user_preference",
+    "favourites": "user_preference",
+    "love": "too_broad",
+    "loved": "too_broad",
+    "my playlist": "personal_tag",
+    "spotify": "platform",
+    "lastfm": "platform"
+  },
+  "aliases": {
+    "hip-hop": "hip hop",
+    "hiphop": "hip hop",
+    "rap": "hip hop",
+    "rnb": "r&b",
+    "rhythm and blues": "r&b",
+    "alt rock": "alternative rock",
+    "post rock": "post-rock",
+    "prog rock": "progressive rock",
+    "dnb": "drum and bass",
+    "drum n bass": "drum and bass",
+    "edm": "electronic",
+    "electronica": "electronic",
+    "jpop": "j-pop",
+    "kpop": "k-pop",
+    "c-pop": "mandopop",
+    "c pop": "mandopop",
+    "cantopop": "cantonese pop",
+    "ost": "soundtrack"
+  },
+  "genres": {
+    "pop": {
+      "aliases": ["pop"],
+      "children": {
+        "indie pop": ["indie pop"],
+        "synthpop": ["synthpop", "synth pop"],
+        "dream pop": ["dream pop"],
+        "mandopop": ["mandopop", "chinese pop", "华语流行"],
+        "j-pop": ["j-pop", "japanese pop"],
+        "k-pop": ["k-pop", "korean pop"]
+      }
+    },
+    "rock": {
+      "aliases": ["rock"],
+      "children": {
+        "alternative rock": ["alternative rock", "alternative"],
+        "indie rock": ["indie rock"],
+        "classic rock": ["classic rock"],
+        "hard rock": ["hard rock"],
+        "progressive rock": ["progressive rock"],
+        "post-rock": ["post-rock"],
+        "punk rock": ["punk", "punk rock"]
+      }
+    },
+    "electronic": {
+      "aliases": ["electronic"],
+      "children": {
+        "ambient": ["ambient", "dark ambient"],
+        "house": ["house", "deep house", "progressive house"],
+        "techno": ["techno"],
+        "trance": ["trance"],
+        "drum and bass": ["drum and bass", "liquid funk"],
+        "trip hop": ["trip hop", "trip-hop"],
+        "chillout": ["chillout", "downtempo"]
+      }
+    },
+    "hip hop": {
+      "aliases": ["hip hop"],
+      "children": {
+        "conscious hip hop": ["conscious hip hop"],
+        "trap": ["trap"],
+        "boom bap": ["boom bap"]
+      }
+    },
+    "r&b": {
+      "aliases": ["r&b"],
+      "children": {
+        "soul": ["soul"],
+        "neo soul": ["neo soul", "neo-soul"],
+        "funk": ["funk"]
+      }
+    },
+    "folk": {
+      "aliases": ["folk"],
+      "children": {
+        "singer-songwriter": ["singer-songwriter", "singer songwriter"],
+        "indie folk": ["indie folk"],
+        "acoustic folk": ["acoustic folk"]
+      }
+    },
+    "jazz": {
+      "aliases": ["jazz"],
+      "children": {
+        "vocal jazz": ["vocal jazz"],
+        "smooth jazz": ["smooth jazz"],
+        "jazz fusion": ["jazz fusion", "fusion"]
+      }
+    },
+    "classical": {
+      "aliases": ["classical"],
+      "children": {
+        "piano": ["piano"],
+        "orchestral": ["orchestral", "symphony"],
+        "modern classical": ["modern classical"]
+      }
+    },
+    "metal": {
+      "aliases": ["metal", "heavy metal"],
+      "children": {
+        "black metal": ["black metal"],
+        "death metal": ["death metal"],
+        "progressive metal": ["progressive metal"],
+        "metalcore": ["metalcore"]
+      }
+    },
+    "soundtrack": {
+      "aliases": ["soundtrack", "score"],
+      "children": {
+        "anime": ["anime"],
+        "game music": ["game music", "video game music"]
+      }
+    }
+  },
+  "facets": {
+    "mood": {
+      "sad": ["sad", "melancholy", "depressing", "heartbreak", "emo"],
+      "calm": ["calm", "relaxing", "peaceful", "mellow", "soft"],
+      "romantic": ["romantic", "love songs"],
+      "energetic": ["energetic", "upbeat", "party"],
+      "dark": ["dark", "gothic"],
+      "dreamy": ["dreamy", "ethereal"]
+    },
+    "era": {
+      "1970s": ["70s", "seventies"],
+      "1980s": ["80s", "eighties"],
+      "1990s": ["90s", "nineties"],
+      "2000s": ["00s", "2000s"],
+      "2010s": ["10s", "2010s"]
+    },
+    "locale": {
+      "chinese": ["chinese", "mandarin", "cantonese", "华语"],
+      "japanese": ["japanese", "japan"],
+      "korean": ["korean", "korea"],
+      "british": ["british", "uk"],
+      "french": ["french", "france"]
+    },
+    "vocal": {
+      "female vocal": ["female vocalists", "female vocalist", "female vocals"],
+      "male vocal": ["male vocalists", "male vocalist", "male vocals"],
+      "instrumental": ["instrumental"],
+      "acoustic": ["acoustic"]
+    }
+  }
+}
